@@ -53,7 +53,9 @@
   <img src="https://komarev.com/ghpvc/?username=infinuts&style=flat-square&color=blue" alt=""/>
 </div>
 
-Contributor at [RobloxGuard](https://github.com/Roblox/RobloxGuard-1.0) & [Foundation AI - Reinforcement Learning Library](https://github.com/Roblox/FAI-RL)
+Contributor at:
+[RobloxGuard](https://github.com/Roblox/RobloxGuard-1.0) & [Foundation AI - Reinforcement Learning Library](https://github.com/Roblox/FAI-RL) 
+[Sober](https://github.com/vinegarhq/sober) [Raea](https://github.com/shinyobjectz/raea/pull/903)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Infinuts&icon=1&color=2)](https://visitcount.itsvg.in)
